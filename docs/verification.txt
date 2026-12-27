@@ -1,0 +1,14 @@
+Ops Queue reference — verification
+==================================
+PASS — 15/15 automated tests (assignment, validation, store)
+PASS — TypeScript tsc --noEmit
+PASS — Next.js optimized production build
+PASS — browser: priority/assignment filters, assignment and unchanged rerun,
+       create request, assign newly created UI request, no page errors
+PASS — narrow 390px mobile viewport: no horizontal overflow
+PASS — malformed JSON and invalid request return HTTP 400
+PASS — GET agents returns derived capacity
+PASS — actual Next.js server stop and restart: 10 requests retained,
+       7 assigned, newly created UI request retained with A3 assignment
+
+The demo store was deleted before packaging so the application will seed fresh.
